@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.nakryuchke.app",
+        "sha256_cert_fingerprints": ["D7:49:E3:30:E1:8C:74:1D:B0:7A:D4:D6:51:C9:E5:86:07:D9:35:7B:FC:C3:8C:E3:B6:7E:8F:A1:6C:D1:84:8A"]
+      }
+    }]
